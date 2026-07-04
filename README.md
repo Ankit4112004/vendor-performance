@@ -47,49 +47,8 @@ Inventory and vendor management directly drive profitability in retail and whole
 
 ## Tech Stack
 
-**Languages &amp; querying:** Python, SQL (SQLite, SQLAlchemy)
+**Languages &amp; querying:** Python, SQL 
 **Analysis:** pandas, NumPy, SciPy, Matplotlib, Seaborn
 **Business intelligence:** Power BI, DAX
 **Environment:** Jupyter Notebook
 
----
-
-## Repository Structure
-
-```
-vendor-performance/
-├── ingestion_db.py                    # Load raw CSVs into a SQLite database
-├── Exploratory Data Analysis.ipynb    # EDA: distributions, outliers, correlations
-├── Vendor Performance Analysis.ipynb  # Business analysis + hypothesis testing
-├── vendor_sales_summary.csv           # Cleaned, feature-engineered dataset
-├── vendor_performance.pbix            # Power BI dashboard
-└── Vendor Performance Report.pdf      # Full written analysis and recommendations
-```
-
----
-
-## Getting Started
-
-```bash
-# clone the repository
-git clone https://github.com/Ankit4112004/vendor-performance.git
-cd vendor-performance
-
-# install dependencies
-pip install pandas numpy scipy matplotlib seaborn sqlalchemy jupyter
-
-# launch the notebooks
-jupyter notebook
-```
-
-The notebooks run against `vendor_sales_summary.csv`, so the analysis reproduces without needing the raw source tables. To open the dashboard, load `vendor_performance.pbix` in Power BI Desktop.
-
----
-
-## Recommendations
-
-- Re-evaluate pricing for low-sales, high-margin brands to grow volume without sacrificing margin.
-- Diversify vendor partnerships to reduce dependency on the top 10 suppliers and mitigate supply-chain risk.
-- Leverage bulk-purchase economics where demand supports it, balancing unit-cost savings against holding costs.
-- Address slow-moving inventory through clearance, revised purchase quantities, or adjusted storage strategy.
-- Strengthen marketing and distribution for low-performing vendors to lift volume while protecting margins.
